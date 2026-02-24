@@ -12,7 +12,7 @@ setup(
     description="A Python library for calculating Pointwise Mutual Information (PMI)",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/guls-1/ppmi",
+    url="https://github.com/guls-1/pmi-calc",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 3 - Alpha",

@@ -41,8 +41,8 @@ pip install ppmi-calc
 ### From source
 
 ```bash
-git clone https://github.com/yourusername/ppmi.git
-cd ppmi
+git clone https://github.com/guls-1/pmi-calc.git
+cd pmi-calc
 pip install -e .
 ```
 
