@@ -1,0 +1,6 @@
+# requirements.txt for PPMI library
+
+# Core dependencies
+numpy>=1.19.0
+
+# Development dependencies (install with: pip install -r requirements-dev.txt)
